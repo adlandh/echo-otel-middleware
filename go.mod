@@ -3,7 +3,7 @@ module github.com/adlandh/echo-otel-middleware/v2
 go 1.26.0
 
 require (
-	github.com/adlandh/response-dumper v1.3.0
+	github.com/adlandh/response-dumper v1.3.1
 	github.com/labstack/echo/v5 v5.4.7
 	github.com/stretchr/testify v1.12.1
 	go.opentelemetry.io/contrib/propagators/b3 v1.47.0
